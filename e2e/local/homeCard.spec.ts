@@ -34,19 +34,17 @@ test('a background sound is not played before the visitor taps', async ({ page }
   expect(consoleErrors(page).filter((e) => !/play|audio|media|NotSupported/i.test(e))).toEqual([]);
 });
 
-test('the admin: Enter after the video link fills the title and the line under it, and they stay editable', async ({ page }) => {
+test('the admin: picking a lesson by name fills an empty title, which stays editable', async ({ page }) => {
   await mockServer(page);
-  await page.route('**/www.youtube.com/oembed**', (route) =>
-    route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ title: 'عنوان من يوتيوب', author_name: 'قناة يوتيوب' }) }),
-  );
   await page.goto('/dev/admin');
   await page.getByRole('button', { name: /^شكل الموقع/ }).click({ timeout: 25000 });
   await page.getByRole('link', { name: 'البطاقة الكبيرة' }).click();
-  await page.getByLabel('رابط فيديو يوتيوب (اختياري)').fill('https://youtu.be/loVFoAlqeCc');
-  await page.getByLabel('رابط فيديو يوتيوب (اختياري)').press('Enter');
-  await expect(page.getByLabel('العنوان', { exact: true })).toHaveValue('عنوان من يوتيوب');
-  await expect(page.getByLabel('السطر تحت العنوان')).toHaveValue('قناة يوتيوب');
-  await page.getByLabel('العنوان', { exact: true }).fill('عنواني الخاص');
-  await expect(page.getByLabel('العنوان', { exact: true })).toHaveValue('عنواني الخاص');
+  const title = page.getByLabel('العنوان', { exact: true });
+  await title.fill('');
+  await page.getByLabel('ابحث باسم الدرس أو الكتاب أو الفيديو').fill('الدرس الأول');
+  await page.getByRole('button', { name: /الدرس الأول/ }).first().click();
+  await expect(title).toHaveValue('الدرس الأول');
+  await title.fill('عنواني الخاص');
+  await expect(title).toHaveValue('عنواني الخاص');
   await expect(page.getByText('كما ستظهر')).toBeVisible();
 });
