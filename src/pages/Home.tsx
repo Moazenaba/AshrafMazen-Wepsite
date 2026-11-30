@@ -33,7 +33,6 @@ export const Home: React.FC = () => {
   const categoryOptions = useMemo(() => buildCategoryOptions(activeCategories, library), [activeCategories, library]);
 
   const displayName = settings.banner_name || DEFAULT_SITE_SETTINGS.banner_name;
-  const aboutText = settings.about_sheikh || DEFAULT_SITE_SETTINGS.about_sheikh || '';
   const visibleLibrary = library.filter((p) => p.id !== JUMUAH_PLAYLIST_ID);
   const recentResume = recentLesson ? getResumeSeconds(recentLesson.id) : 0;
   const recentDuration = recentLesson ? (getLessonProgress(recentLesson.id)?.duration ?? 0) : 0;
@@ -79,7 +78,7 @@ export const Home: React.FC = () => {
 
         <ChannelPlaylists visibleLibrary={visibleLibrary} />
 
-        <AboutSection aboutText={aboutText} />
+        <AboutSection />
 
       </div>
     </div>
