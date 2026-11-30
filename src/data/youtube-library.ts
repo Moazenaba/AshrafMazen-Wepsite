@@ -396,9 +396,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OaS9laiTEk1qiTT4Tvcm2E",
     "title": "٢٠٠ سؤال وجواب",
-    "count": "90 فيديو",
-    "latestVideoId": "qtjJ7u_XGDk",
+    "count": "91 فيديو",
+    "latestVideoId": "QA8yyqNJeAA",
     "videos": [
+      {
+        "id": "QA8yyqNJeAA",
+        "title": "200 سؤال وجواب (86)|طبقات العصاة من أهل التوحيد | # الشيخ _ أشرف _ مازن"
+      },
       {
         "id": "qtjJ7u_XGDk",
         "title": "200 سؤال وجواب (85)| مامعنى التوبة النصوح وما شروطها ؟| #الشيخ _ أشرف _ مازن"
