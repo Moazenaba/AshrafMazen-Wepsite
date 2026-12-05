@@ -1223,9 +1223,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_NcmgwOimYSUQVJVK9WwM3_",
     "title": "خطب الجمعة",
-    "count": "141 فيديو",
-    "latestVideoId": "sDUAvNfkJzQ",
+    "count": "142 فيديو",
+    "latestVideoId": "ZFIkQYUKLAU",
     "videos": [
+      {
+        "id": "ZFIkQYUKLAU",
+        "title": "خطبة الجمعة | حق الطريق |# لفضيلة الشيخ_أشرف_مازن"
+      },
       {
         "id": "sDUAvNfkJzQ",
         "title": "خطبة الجمعة|  حقوق الطفل فى الإسلام | # الشيخ _ أشرف _ مازن"
