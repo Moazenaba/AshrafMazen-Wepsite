@@ -18,9 +18,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OGrX6jYN80Rw8XaCkBqGTW",
     "title": "الوابل الصيب",
-    "count": "21 فيديو",
-    "latestVideoId": "97IefgSKav4",
+    "count": "22 فيديو",
+    "latestVideoId": "Efneq6kd5_U",
     "videos": [
+      {
+        "id": "Efneq6kd5_U",
+        "title": "الوابل الصيب (23)| تعظيم أوامر الله عزوجل ونواهيه2 | # لفضيلة الشيخ _ أشرف _ مازن"
+      },
       {
         "id": "97IefgSKav4",
         "title": "الوابل الصيب (22)| تعظيم أوامر الله عزوجل ونواهيه (1) | # الشيخ _ أشرف _ مازن"
