@@ -18,9 +18,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OGrX6jYN80Rw8XaCkBqGTW",
     "title": "الوابل الصيب",
-    "count": "22 فيديو",
-    "latestVideoId": "Efneq6kd5_U",
+    "count": "23 فيديو",
+    "latestVideoId": "MInZUIWNiiY",
     "videos": [
+      {
+        "id": "MInZUIWNiiY",
+        "title": "الوابل الصيب 18تَفَاضُل الْأَعْمَال بِتَفَاضُل مَا فِي الْقُلُوبِ مِنْ حَقَائِقِ الْإِيمَانِ|الشيخ أ"
+      },
       {
         "id": "Efneq6kd5_U",
         "title": "الوابل الصيب (23)| تعظيم أوامر الله عزوجل ونواهيه2 | # لفضيلة الشيخ _ أشرف _ مازن"
@@ -400,9 +404,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OaS9laiTEk1qiTT4Tvcm2E",
     "title": "٢٠٠ سؤال وجواب",
-    "count": "91 فيديو",
-    "latestVideoId": "QA8yyqNJeAA",
+    "count": "92 فيديو",
+    "latestVideoId": "Y3cGerB2XLA",
     "videos": [
+      {
+        "id": "Y3cGerB2XLA",
+        "title": "200 سؤال وجواب (87)| الحدود زواجر و جوابر| # لفضيلة الشيخ _ أشرف _ مازن"
+      },
       {
         "id": "QA8yyqNJeAA",
         "title": "200 سؤال وجواب (86)|طبقات العصاة من أهل التوحيد | # الشيخ _ أشرف _ مازن"
