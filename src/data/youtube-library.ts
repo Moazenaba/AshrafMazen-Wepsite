@@ -18,9 +18,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OGrX6jYN80Rw8XaCkBqGTW",
     "title": "الوابل الصيب",
-    "count": "23 فيديو",
-    "latestVideoId": "MInZUIWNiiY",
+    "count": "24 فيديو",
+    "latestVideoId": "2dfoKWKEV-w",
     "videos": [
+      {
+        "id": "2dfoKWKEV-w",
+        "title": "الوابل الصيب (24 )| أنواع الدواوين التي تتعلق بأعمال  الإنسان في الدنيا والآخرة|#الشيخ _أشرف _ مازن"
+      },
       {
         "id": "MInZUIWNiiY",
         "title": "الوابل الصيب | 18 | تَفَاضُل الْأَعْمَال بِتَفَاضُل مَا فِي الْقُلُوبِ مِنْ حَقَائِقِ الْإِيمَانِ",
