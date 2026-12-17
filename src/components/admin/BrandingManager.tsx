@@ -7,6 +7,7 @@ import { HomeFeatureSettings } from './branding/HomeFeatureSettings';
 import { SideMenuSettings } from './branding/SideMenuSettings';
 import { LiveStreamSettings } from './branding/LiveStreamSettings';
 import { WelcomeSoundSettings } from './branding/WelcomeSoundSettings';
+import { QuranSettingsPanel } from './branding/QuranSettingsPanel';
 
 // The admin's "شكل الموقع والتواصل" tab. A row of links at the top jumps to each part, so nothing has to be scrolled for.
 const SECTIONS: { id: string; label: string; element: React.ReactNode }[] = [
@@ -16,6 +17,7 @@ const SECTIONS: { id: string; label: string; element: React.ReactNode }[] = [
   { id: 'sec-card', label: 'البطاقة الكبيرة (صورة وصوت)',element: <HomeFeatureSettings /> },
   { id: 'sec-menu', label: 'القائمة الجانبية', element: <SideMenuSettings /> },
   { id: 'sec-welcome', label: 'صوت الترحيب', element: <WelcomeSoundSettings /> },
+  { id: 'sec-quran', label: 'القرآن الكريم', element: <QuranSettingsPanel /> },
   { id: 'sec-contact', label: 'بيانات التواصل', element: <ContactSettings /> },
   { id: 'sec-social', label: 'روابط التواصل الاجتماعي', element: <SocialLinks /> },
 ];

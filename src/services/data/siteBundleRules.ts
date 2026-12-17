@@ -10,6 +10,7 @@ import { parseHomeFeature } from './homeFeatureRules';
 import { parseSideMenu } from './sideMenuRules';
 import { parseWelcomeSound } from './welcomeSoundRules';
 import { parseLiveStream } from './liveStreamRules';
+import { parseQuranSettings } from './quranSettingsRules';
 import { DEFAULT_NAME_FONT } from '../../constants/nameFonts';
 import type { LessonWithRelations } from './shared';
 
@@ -62,6 +63,7 @@ export function bundleContent(bundle: SiteBundle): SiteContent {
     menu: parseSideMenu(map.get(SITE_CONTENT_KEYS.menu)),
     welcome: parseWelcomeSound(map.get(SITE_CONTENT_KEYS.welcome)),
     live: parseLiveStream(map.get(SITE_CONTENT_KEYS.live)),
+    quran: parseQuranSettings(map.get(SITE_CONTENT_KEYS.quran)),
   };
 }
 

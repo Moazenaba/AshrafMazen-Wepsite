@@ -1,13 +1,20 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { RecitersList } from './quran/RecitersList';
 import { RadiosList } from './quran/RadiosList';
 import { SurahGrid } from './quran/SurahGrid';
 import { preferredChoice, readerPath, useQuranCatalog } from './quran/useQuranCatalog';
+import { getSiteContent } from '../services/data/siteContent';
+import { EMPTY_QURAN, visibleReciters, type QuranSettings } from '../services/data/quranSettingsRules';
 import { firstReciterWith, moshafSurahs } from '../services/quran/quranRules';
 
 // The Quran section: recitations by reciter, and live Quran radio stations
 export const QuranPage: React.FC = () => {
-  const { reciters, surahs, riwayat, loading, failed } = useQuranCatalog();
+  const { reciters: allReciters, surahs, riwayat, loading, failed } = useQuranCatalog();
+  const [settings, setSettings] = useState<QuranSettings>(EMPTY_QURAN);
+  useEffect(() => {
+    getSiteContent().then((c) => setSettings(c.quran)).catch(() => {});
+  }, []);
+  const reciters = useMemo(() => visibleReciters(allReciters, settings), [allReciters, settings]);
   const [tab, setTab] = useState<'reciters' | 'surahs' | 'radios'>('reciters');
 
   // A surah opens in the reader with the reciter used last, else the first reciter who has that surah

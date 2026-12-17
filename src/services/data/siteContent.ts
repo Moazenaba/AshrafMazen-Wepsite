@@ -21,6 +21,7 @@ import { deleteIfUnused } from './fileUsage';
 import { bundleContent } from './siteBundleRules';
 import { cleanHomeFeature, parseHomeFeature, validateHomeFeature, type HomeFeature } from './homeFeatureRules';
 import { cleanLiveStream, parseLiveStream, validateLiveStream, type LiveStream } from './liveStreamRules';
+import { cleanQuranSettings, parseQuranSettings, type QuranSettings } from './quranSettingsRules';
 import { cleanWelcomeSound, parseWelcomeSound, validateWelcomeSound, type WelcomeSound } from './welcomeSoundRules';
 
 let cached: SiteContent | null = null;
@@ -44,6 +45,7 @@ export async function getSiteContent(forceRefresh = false): Promise<SiteContent>
         menu: parseSideMenu(byKey.get(SITE_CONTENT_KEYS.menu)),
         welcome: parseWelcomeSound(byKey.get(SITE_CONTENT_KEYS.welcome)),
         live: parseLiveStream(byKey.get(SITE_CONTENT_KEYS.live)),
+        quran: parseQuranSettings(byKey.get(SITE_CONTENT_KEYS.quran)),
       };
       return cached;
     }
@@ -108,6 +110,12 @@ export async function saveLiveStream(live: LiveStream): Promise<LiveStream> {
   const problem = validateLiveStream(clean);
   if (problem) throw new Error(problem);
   await write(SITE_CONTENT_KEYS.live, clean);
+  return clean;
+}
+
+export async function saveQuranSettings(quran: QuranSettings): Promise<QuranSettings> {
+  const clean = cleanQuranSettings(quran);
+  await write(SITE_CONTENT_KEYS.quran, clean);
   return clean;
 }
 

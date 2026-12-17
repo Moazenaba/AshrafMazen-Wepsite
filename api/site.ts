@@ -16,6 +16,7 @@ export const SETTING_KEYS = [
   'side_menu',
   'welcome_sound',
   'live_stream',
+  'quran_settings',
   'lesson_extras',
 ];
 
