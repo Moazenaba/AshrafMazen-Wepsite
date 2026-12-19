@@ -2587,9 +2587,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_NcmgwOimYSUQVJVK9WwM3_",
     "title": "خطب الجمعة",
-    "count": "230 فيديو",
-    "latestVideoId": "ZFIkQYUKLAU",
+    "count": "231 فيديو",
+    "latestVideoId": "bUHNGc-pcPw",
     "videos": [
+      {
+        "id": "bUHNGc-pcPw",
+        "title": "خطبة الجمعة  | نجدة المكروبين | # لفضلية الشيخ أسرف _ مازن"
+      },
       {
         "id": "ZFIkQYUKLAU",
         "title": "خطبة الجمعة | حق الطريق |# لفضيلة الشيخ_أشرف_مازن",
