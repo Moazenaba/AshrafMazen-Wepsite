@@ -601,9 +601,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OGrX6jYN80Rw8XaCkBqGTW",
     "title": "الوابل الصيب",
-    "count": "24 فيديو",
-    "latestVideoId": "2dfoKWKEV-w",
+    "count": "25 فيديو",
+    "latestVideoId": "QnSGINSbIEM",
     "videos": [
+      {
+        "id": "QnSGINSbIEM",
+        "title": "الوابل الصيب (25)| الصَّلَاةُ الْمَقْبُولَةُ عِنْدَ اللَّهِ عَزَّ وَجَلَّ| #الشيخ - أشرف _ مازن"
+      },
       {
         "id": "2dfoKWKEV-w",
         "title": "الوابل الصيب (24 )| أنواع الدواوين التي تتعلق بأعمال  الإنسان في الدنيا والآخرة|#الشيخ _أشرف _ مازن",
