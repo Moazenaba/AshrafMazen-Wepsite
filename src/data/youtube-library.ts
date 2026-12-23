@@ -601,9 +601,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_OGrX6jYN80Rw8XaCkBqGTW",
     "title": "الوابل الصيب",
-    "count": "25 فيديو",
-    "latestVideoId": "QnSGINSbIEM",
+    "count": "26 فيديو",
+    "latestVideoId": "Bx9r3qxA0Xs",
     "videos": [
+      {
+        "id": "Bx9r3qxA0Xs",
+        "title": "الوابل الصيب (26) | أَنْوَاعُ الْقُلُوبِ فِي الصَّلَاةِ | # فضيلة الشيخ | أشرف _ مازن"
+      },
       {
         "id": "QnSGINSbIEM",
         "title": "الوابل الصيب (25)| الصَّلَاةُ الْمَقْبُولَةُ عِنْدَ اللَّهِ عَزَّ وَجَلَّ| #الشيخ - أشرف _ مازن"
