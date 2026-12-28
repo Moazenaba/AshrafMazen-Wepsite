@@ -16,6 +16,18 @@ export interface LibraryPlaylist {
 
 export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
+    "id": "PLaN1jgDrjxD4",
+    "title": "مقاطع قصيرة",
+    "count": "1 فيديو",
+    "latestVideoId": "_fhov4JJDFg",
+    "videos": [
+      {
+        "id": "_fhov4JJDFg",
+        "title": "بعض ماحدث في مناقشة رسالة الماجستير الخاصة بشيخنا الحبيب رسلان _ حفظه الله _ | #الشيخ أشرف _ مازن"
+      }
+    ]
+  },
+  {
     "id": "PLWgJCHnMhXug",
     "title": "خلاصة الكلام على عمدة الأحكام",
     "count": "115 فيديو",
