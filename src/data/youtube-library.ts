@@ -2611,9 +2611,13 @@ export const YOUTUBE_LIBRARY: LibraryPlaylist[] = [
   {
     "id": "PLHcd1VuAeT_NcmgwOimYSUQVJVK9WwM3_",
     "title": "خطب الجمعة",
-    "count": "232 فيديو",
-    "latestVideoId": "-SWv1Ih3X5I",
+    "count": "233 فيديو",
+    "latestVideoId": "AYQTIC3F3kI",
     "videos": [
+      {
+        "id": "AYQTIC3F3kI",
+        "title": "خطبة الجمعة  |الإسراء والمعراج | # فضيلة الشيخ _ أشرف _ مازن"
+      },
       {
         "id": "-SWv1Ih3X5I",
         "title": "خطبة الجمعة | حماية النفس البشرية | # الشيخ _ أشرف _ مازن"
